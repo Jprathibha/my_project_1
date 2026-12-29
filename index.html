@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Janadhi Prathibha — Computer Engineering undergraduate at the University of Peradeniya."
+  />
+  <title>Janadhi Prathibha — Computer Engineering Undergraduate</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Janadhi Prathibha home">
+        <span class="brand-mark" aria-hidden="true">JP</span>
+        <span class="brand-text">Janadhi Prathibha</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Computer Engineering Undergraduate
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            Crafting <em>thoughtful</em> interfaces and resilient web software.
+          </h1>
+          <p class="hero-lead">
+            I’m Janadhi Prathibha, a Computer Engineering undergraduate at the
+            University of Peradeniya building clean, thoughtful, and reliable
+            software.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              View Selected Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Based in</dt>
+              <dd>Peradeniya, Sri Lanka</dd>
+            </div>
+            <div>
+              <dt>University</dt>
+              <dd>University of Peradeniya</dd>
+            </div>
+            <div>
+              <dt>Program</dt>
+              <dd>Computer Engineering</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="portrait-card">
+            <div class="portrait-art">
+              <div class="art-ring art-ring-outer"></div>
+              <div class="art-ring art-ring-inner"></div>
+              <div class="art-grid"></div>
+              <div class="art-monogram">JP</div>
+            </div>
+            <div class="portrait-caption">
+              <span class="mono">portfolio / 2026</span>
+              <span>HTML · CSS · JS · React</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01</span>
+          <div>
+            <h2 id="about-title" class="section-title">About Me</h2>
+            <p class="section-subtitle">
+              Blending engineering discipline with an editorial eye for clarity.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I’m Janadhi Prathibha, a Computer Engineering undergraduate at the
+              University of Peradeniya interested in software engineering, web
+              development, and thoughtful system design.
+            </p>
+            <p>
+              I enjoy turning ideas into clean, reliable, and accessible
+              applications while continuously sharpening my foundations across
+              code, architecture, and user experience.
+            </p>
+          </div>
+
+          <div class="about-details reveal">
+            <div class="detail-card">
+              <h3>Core Toolkit</h3>
+              <ul class="tag-list" aria-label="Technical skills">
+                <li>HTML5 &amp; Semantics</li>
+                <li>Modern CSS / Grid</li>
+                <li>JavaScript (ES2024)</li>
+                <li>TypeScript</li>
+                <li>React &amp; Next.js</li>
+                <li>Accessibility (WCAG)</li>
+                <li>Figma &amp; Prototyping</li>
+                <li>Performance Auditing</li>
+              </ul>
+            </div>
+
+            <div class="stats-row">
+              <div class="stat-item">
+                <span class="stat-value">28+</span>
+                <span class="stat-label">Shipped projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">99</span>
+                <span class="stat-label">Avg. Lighthouse score</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">12</span>
+                <span class="stat-label">Happy teams</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div class="header-title-wrap">
+            <span class="section-index">02</span>
+            <div>
+              <h2 id="projects-title" class="section-title">Selected Projects</h2>
+              <p class="section-subtitle">
+                A curated mix of web applications, design systems, and open-source tools.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="web">Web App</button>
+            <button type="button" class="filter-btn" data-filter="design">Design</button>
+            <button type="button" class="filter-btn" data-filter="opensource">Open Source</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-thumb thumb-terracotta">
+              <div class="mock-window">
+                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-lines">
+                  <div class="mock-line wide"></div>
+                  <div class="mock-line"></div>
+                  <div class="mock-pills"><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Web App</span>
+                <span class="mono">2026</span>
+              </div>
+              <h3 class="project-title">Northstar Analytics</h3>
+              <p class="project-desc">
+                Lightweight revenue and retention dashboard with keyboard-first navigation and instant CSV export.
+              </p>
+              <div class="project-footer">
+                <span class="project-stack">JavaScript · CSS Grid · Charting</span>
+                <button type="button" class="text-link project-open" data-project="northstar">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-thumb thumb-forest">
+              <div class="mock-tokens">
+                <span class="swatch s1"></span>
+                <span class="swatch s2"></span>
+                <span class="swatch s3"></span>
+                <span class="swatch s4"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Design</span>
+                <span class="mono">2025</span>
+              </div>
+              <h3 class="project-title">Looma Design System</h3>
+              <p class="project-desc">
+                Multi-brand token architecture and accessible UI primitives powering four customer web apps.
+              </p>
+              <div class="project-footer">
+                <span class="project-stack">Figma · CSS Tokens · ARIA</span>
+                <button type="button" class="text-link project-open" data-project="looma">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="opensource">
+            <div class="project-thumb thumb-slate">
+              <div class="mock-code">
+                <code>const focus = trap(modal);</code>
+                <code>focus.activate();</code>
+                <code class="dim">// 0 dependencies · 1.2kb</code>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Open Source</span>
+                <span class="mono">2025</span>
+              </div>
+              <h3 class="project-title">FocusKeep</h3>
+              <p class="project-desc">
+                Zero-dependency JavaScript utility for accessible modal focus trapping and Escape key handling.
+              </p>
+              <div class="project-footer">
+                <span class="project-stack">TypeScript · Vitest · npm</span>
+                <button type="button" class="text-link project-open" data-project="focuskeep">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-thumb thumb-amber">
+              <div class="mock-notes">
+                <div class="note-row active"></div>
+                <div class="note-row"></div>
+                <div class="note-row short"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Web App</span>
+                <span class="mono">2025</span>
+              </div>
+              <h3 class="project-title">Daybook Journal</h3>
+              <p class="project-desc">
+                Offline-first daily planner and markdown notebook using IndexedDB for instant local sync.
+              </p>
+              <div class="project-footer">
+                <span class="project-stack">HTML5 · IndexedDB · PWA</span>
+                <button type="button" class="text-link project-open" data-project="daybook">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-thumb thumb-indigo">
+              <div class="mock-type">
+                <span class="serif-sample">Aa</span>
+                <span class="mono-sample">Inter / 1.5</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Design</span>
+                <span class="mono">2024</span>
+              </div>
+              <h3 class="project-title">TypeScale Studio</h3>
+              <p class="project-desc">
+                Interactive fluid typography calculator generating ready-to-copy CSS <code>clamp()</code> scales.
+              </p>
+              <div class="project-footer">
+                <span class="project-stack">CSS Clamp · Vanilla JS</span>
+                <button type="button" class="text-link project-open" data-project="typescale">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="opensource">
+            <div class="project-thumb thumb-olive">
+              <div class="mock-badge-stack">
+                <span class="pill">v2.4.0</span>
+                <span class="pill muted">MIT License</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Open Source</span>
+                <span class="mono">2024</span>
+              </div>
+              <h3 class="project-title">GridBench CLI</h3>
+              <p class="project-desc">
+                Command-line tool that audits static HTML pages for layout shift, contrast issues, and oversized images.
+              </p>
+              <div class="project-footer">
+                <span class="project-stack">Node.js · CLI · Audits</span>
+                <button type="button" class="text-link project-open" data-project="gridbench">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03</span>
+          <div>
+            <h2 id="contact-title" class="section-title">Let’s Work Together</h2>
+            <p class="section-subtitle">
+              Have a project in mind, a role to discuss, or just want to say hello?
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              I typically respond within one business day. Share a quick note
+              about what you’re building and I’ll get right back to you.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Jprathibha" target="_blank" rel="noreferrer">github.com/Jprathibha</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Jordan Lee"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="jordan@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Website redesign / Product engineering"
+              />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me a little about your project, timeline, and goals..."
+                required
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="submit-btn">
+                Send Message
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+              </button>
+              <p class="form-note">Demo form — validated locally in your browser.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Janadhi Prathibha. Built with semantic HTML, CSS, and vanilla JavaScript.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+      <div class="modal-meta">
+        <span class="project-category" id="modal-category"></span>
+        <span class="mono" id="modal-year"></span>
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <div class="modal-section">
+        <h4>Highlights</h4>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Stack</h4>
+        <div class="tag-list" id="modal-stack"></div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modal-inquire">Discuss a Similar Project</a>
+        <a href="https://github.com/Jprathibha" target="_blank" rel="noreferrer" class="btn btn-secondary" id="modal-link">
+          View Repository ↗
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
