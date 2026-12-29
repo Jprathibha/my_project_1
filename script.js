@@ -3,89 +3,74 @@
    ========================================================================== */
 
 const PROJECT_DETAILS = {
-  northstar: {
-    title: "Northstar Analytics",
+  giftora: {
+    title: "Giftora – Custom Gift Box Marketplace",
     category: "Web App",
-    year: "2026",
+    year: "CO2060",
     summary:
-      "A lightweight revenue and customer retention dashboard designed for small SaaS teams who want fast answers without heavyweight BI setup.",
+      "A scalable multi-vendor marketplace built with React, Node.js, and MySQL/MongoDB where users mix products from different sellers to create custom gift boxes, including personalization and vendor management.",
     highlights: [
-      "Built responsive CSS Grid layouts that stay legible from phones to ultrawide monitors.",
-      "Implemented keyboard shortcuts (/, Escape, arrow keys) for rapid metric filtering.",
-      "Cut initial bundle size by 48% with lazy-loaded views and zero unnecessary dependencies."
+      "Supports multi-vendor catalogs where customers combine items from different sellers into a single custom gift box.",
+      "Includes gift box personalization options alongside dedicated vendor management workflows.",
+      "Built as a scalable full-stack web application using React, Node.js, and MySQL/MongoDB."
     ],
-    stack: ["JavaScript", "CSS Grid", "SVG Charts", "REST API"],
-    repoUrl: "https://github.com/Jprathibha"
+    stack: ["React", "Node.js", "MySQL", "MongoDB"],
+    repoUrl: "https://github.com/cepdnaclk/e23-co2060-GiftBox-Customization-Marketplace"
   },
-  looma: {
-    title: "Looma Design System",
-    category: "Design",
-    year: "2025",
-    summary:
-      "A multi-brand design token architecture and accessible component specification shared across four customer-facing products.",
-    highlights: [
-      "Defined semantic color, spacing, and typography tokens with automatic dark mode parity.",
-      "Documented WCAG AA focus states, keyboard patterns, and reduced-motion behavior.",
-      "Reduced UI inconsistency bugs across feature squads by standardizing core primitives."
-    ],
-    stack: ["Figma", "CSS Custom Properties", "ARIA", "Storybook"],
-    repoUrl: "https://github.com/Jprathibha"
-  },
-  focuskeep: {
-    title: "FocusKeep",
-    category: "Open Source",
-    year: "2025",
-    summary:
-      "A tiny, zero-dependency JavaScript utility for reliable modal focus trapping, background scroll lock, and Escape-key restoration.",
-    highlights: [
-      "Handles dynamic DOM updates, nested dialogs, and Shadow DOM focusable elements.",
-      "Ships under 1.2 kB gzipped with full TypeScript definitions and unit tests.",
-      "Adopted by multiple open-source component kits for lightweight accessibility."
-    ],
-    stack: ["TypeScript", "DOM APIs", "Vitest", "npm"],
-    repoUrl: "https://github.com/Jprathibha"
-  },
-  daybook: {
-    title: "Daybook Journal",
+  "forensic-db": {
+    title: "Forensic Medical Database System",
     category: "Web App",
-    year: "2025",
+    year: "3NF · 27 Tables",
     summary:
-      "An offline-first daily planner and markdown notebook that stores entries locally in IndexedDB with zero sign-up required.",
+      "A complete 3NF relational database schema with 27 tables, ER/EER diagrams, SQL implementation scripts, and technical documentation.",
     highlights: [
-      "Instant read/write performance with local IndexedDB persistence and JSON backup export.",
-      "Distraction-free writing mode with automatic daily templates and full-text search.",
-      "Installable progressive web app with crisp print stylesheets."
+      "Normalized to Third Normal Form (3NF) across 27 interconnected relational tables.",
+      "Modeled with detailed Entity-Relationship (ER) and Enhanced ER (EER) diagrams.",
+      "Includes SQL implementation scripts accompanied by technical documentation."
     ],
-    stack: ["HTML5", "IndexedDB", "Service Workers", "Vanilla JS"],
-    repoUrl: "https://github.com/Jprathibha"
+    stack: ["SQL", "Relational Modeling", "3NF", "ER / EER Diagrams"],
+    repoUrl: ""
   },
-  typescale: {
-    title: "TypeScale Studio",
+  "study-platform": {
+    title: "Multilingual AI Study Platform Proposal",
     category: "Design",
-    year: "2024",
+    year: "Proposal",
     summary:
-      "An interactive fluid typography calculator that previews modular heading scales across breakpoints and outputs clean CSS clamp() rules.",
+      "A project proposal for a trilingual (Sinhala, Tamil, English) AI study assistant for G.C.E. Advanced Level students in Sri Lanka to manage schedules, track exam countdowns, and generate quizzes and short notes.",
     highlights: [
-      "Real-time viewport slider comparing mobile and desktop rhythm side by side.",
-      "One-click copy for CSS custom properties and Tailwind configuration snippets.",
-      "Includes contrast ratio previews for heading and body font pairings."
+      "Designed for trilingual accessibility in Sinhala, Tamil, and English.",
+      "Tailored to G.C.E. Advanced Level students in Sri Lanka with study schedules and exam countdown tracking.",
+      "Outlines AI-assisted workflows for generating quizzes and concise short notes."
     ],
-    stack: ["CSS Clamp", "Vanilla JS", "Fluid Typography"],
+    stack: ["Product Proposal", "AI Study Assistant", "Trilingual UX", "EdTech"],
+    repoUrl: ""
+  },
+  "open-source": {
+    title: "Open Source Contribution",
+    category: "Open Source",
+    year: "GitHub",
+    summary:
+      "Contributed to the first-contributions repository on GitHub as part of open-source workflow practice.",
+    highlights: [
+      "Practiced the standard fork, branch, commit, push, and pull request workflow.",
+      "Collaborated on the first-contributions open-source repository on GitHub."
+    ],
+    stack: ["Git", "GitHub", "Pull Requests", "Open Source"],
     repoUrl: "https://github.com/Jprathibha"
   },
-  gridbench: {
-    title: "GridBench CLI",
-    category: "Open Source",
-    year: "2024",
+  portfolio: {
+    title: "Personal Portfolio Website",
+    category: "Web App",
+    year: "GitHub Pages",
     summary:
-      "A fast command-line checker that scans static HTML and CSS projects for missing alt text, low-contrast tokens, and oversized assets.",
+      "A responsive, modern portfolio built with semantic HTML, CSS custom properties (light/dark theme), and vanilla JavaScript, hosted on GitHub Pages.",
     highlights: [
-      "Outputs clear, color-coded terminal summaries suitable for local dev or CI checks.",
-      "Supports custom budgets and ignore rules via a single JSON config file.",
-      "Helps small teams catch common accessibility and performance regressions early."
+      "Implements light and dark theming using CSS custom properties with saved preference.",
+      "Features interactive project category filtering, accessible detail modals, and responsive navigation.",
+      "Built with semantic HTML and vanilla JavaScript with zero frameworks, hosted on GitHub Pages."
     ],
-    stack: ["Node.js", "CLI", "HTML Parser", "CI/CD"],
-    repoUrl: "https://github.com/Jprathibha"
+    stack: ["Semantic HTML", "CSS Custom Properties", "Vanilla JavaScript", "GitHub Pages"],
+    repoUrl: "https://github.com/Jprathibha/my_project_1"
   }
 };
 
@@ -127,12 +112,12 @@ function initThemeToggle() {
       document.documentElement.removeAttribute("data-theme");
       try {
         localStorage.setItem("portfolio-theme", "light");
-      } catch {}
+      } catch { }
     } else {
       document.documentElement.setAttribute("data-theme", "dark");
       try {
         localStorage.setItem("portfolio-theme", "dark");
-      } catch {}
+      } catch { }
     }
     syncAria();
   });
@@ -264,7 +249,15 @@ function initProjectModal() {
     yearEl.textContent = data.year;
     titleEl.textContent = data.title;
     summaryEl.textContent = data.summary;
-    repoLink.href = data.repoUrl;
+    if (data.repoUrl) {
+      repoLink.href = data.repoUrl;
+      repoLink.hidden = false;
+      repoLink.style.display = "";
+    } else {
+      repoLink.removeAttribute("href");
+      repoLink.hidden = true;
+      repoLink.style.display = "none";
+    }
 
     highlightsEl.innerHTML = "";
     data.highlights.forEach((item) => {

@@ -757,10 +757,21 @@ code,
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
 }
 
-.swatch.s1 { background: #1f6f50; }
-.swatch.s2 { background: #40916c; }
-.swatch.s3 { background: #d8f3dc; }
-.swatch.s4 { background: #1b2420; }
+.swatch.s1 {
+  background: #1f6f50;
+}
+
+.swatch.s2 {
+  background: #40916c;
+}
+
+.swatch.s3 {
+  background: #d8f3dc;
+}
+
+.swatch.s4 {
+  background: #1b2420;
+}
 
 .mock-code {
   width: 90%;
@@ -1170,6 +1181,7 @@ code,
 
 /* Responsive */
 @media (max-width: 960px) {
+
   .hero-grid,
   .about-grid,
   .contact-grid {
